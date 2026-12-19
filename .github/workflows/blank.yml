@@ -1,0 +1,9 @@
+kawaii-rampage/
+├── index.html
+├── manifest.webmanifest
+├── sw.js
+├── LEIA-ME.txt
+└── icons/
+    ├── icon-192.png
+    ├── icon-512.png
+    └── icon-512-maskable.png
